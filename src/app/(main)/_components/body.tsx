@@ -9,7 +9,6 @@ const MainBody = () => {
         <div className="w-full flex px-2 overflo flex-col justify-between">
             <h1  onMouseOver={() => {setIsActive(true)}} onMouseLeave={() => {setIsActive(false)}} style={{fontFamily: 'Pilowlava', fontSize: "clamp(3rem, 26vw, 400px)"}} className="font-bold cursor-none  flex pilowlava shrink"> SAMO</h1>
             <Cursor isActive={isActive}/>
-
             <div className='px-4 lg:w-full flex w-3xl justify-between text-xs font-semibold'>
                 <span>
                     <li>Front-end</li>
