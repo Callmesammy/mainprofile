@@ -16,11 +16,7 @@ const MainBody = () => {
                     <li>DrzzleOrm</li>
                     <li>Shadcn</li>
                     <li>Postgress</li>
-                    <li>Tailwindcss</li>
-                    
-
-
-
+                    <li>TailwindCss</li>
                 </span>
                 <span className='gap-3 space-x-6 grid md:grid-cols-2 '>
                     <span className=''>
