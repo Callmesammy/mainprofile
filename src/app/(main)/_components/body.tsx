@@ -6,11 +6,11 @@ const MainBody = () => {
 
 
     return (
-        <div className="w-full flex px-2 overflow-hidden flex-col">
-            <h1 onMouseOver={() => {setIsActive(true)}} onMouseLeave={() => {setIsActive(false)}} style={{fontFamily: 'Pilowlava'}} className=" cursor-none  flex pilowlava text-9xl lg:text-[400px] md:text-[240px]"> SAMO</h1>
+        <div className="w-full flex px-2 overflo flex-col justify-between">
+            <h1  onMouseOver={() => {setIsActive(true)}} onMouseLeave={() => {setIsActive(false)}} style={{fontFamily: 'Pilowlava', fontSize: "clamp(3rem, 26vw, 400px)"}} className="font-bold cursor-none  flex pilowlava shrink"> SAMO</h1>
             <Cursor isActive={isActive}/>
 
-            <div className='px-4 flex w-3xl justify-between text-xs font-semibold'>
+            <div className='px-4 lg:w-full flex w-3xl justify-between text-xs font-semibold'>
                 <span>
                     <li>Front-end</li>
                     <li>Backend</li>
@@ -23,8 +23,8 @@ const MainBody = () => {
 
 
                 </span>
-                <span className='gap-3 grid grid-cols-2 '>
-                    <span>
+                <span className='gap-3 space-x-6 grid md:grid-cols-2 '>
+                    <span className=''>
                          <li>SAY HELLO AT</li>
                     <li>samsonimoh17@gmail.com</li>
                     <li>[ ....... ]</li>

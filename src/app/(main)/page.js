@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react'
 import MainBody from './_components/body'
 import Play from '@/components/play'
 import Smile from '@/components/smile'
+import About from './_components/aboutme'
 
 export default function Home() {
   const [loading, setLoading] = useState(false)
@@ -18,11 +19,13 @@ export default function Home() {
 
 {loading ? (
   
-    <div>
+    <div className='w-full h-full flex flex-col'>
        <section>
       <MainBody/>
-   
       
+     </section>
+     <section>
+      <About/>      
      </section>
     </div>
   ): (
