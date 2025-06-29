@@ -3,11 +3,11 @@ import Project from '@/components/project'
 
 export default function Projecting() {
 
-  const projects = [
+   const projects = [
     {
       title1: "Jomor",
       title2: "Design",
-      src: "/jomor_design.jpeg"
+      src: "jomor_design.jpeg"
     },
     {
       title1: "La",

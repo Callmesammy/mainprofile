@@ -22,27 +22,24 @@ export default function Home() {
     return ()=> clearTimeout(timer)
 },[])
   return (
-    <main className='flex w-full flex-col mb-3 overflow-hidden'>
+    <main className='flex w-full flex-col '>
 
 {loading ? (
     <SmoothScroll>
-      <div className="w-full flex flex-col">
-  
-       <section>
-      <MainBody/>
-      
-     </section>
-     <section>
+      <div className=" overflow-hidden flex flex-col">
+
+             <MainBody/>
+ 
+       <section className="hidden ">
       <About/>      
      </section>
-    <section>
+    <section className="hidden md:block w-full">
   <Projecting/>
-  gdgd
       </section>
     </div>
     </SmoothScroll>
   ): (
-  <div className='flex gap-2 w-full items-center h-screen justify-center'>
+  <div className='flex gap-2 w-full items-center h-screen  justify-center '>
     <Play/>
     <Smile/>
   </div>
