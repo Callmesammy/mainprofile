@@ -8,7 +8,11 @@ import About from './_components/aboutme'
 import SmoothScroll from '@/components/smoothScroll';
 
 
+
+
+
 export default function Home() {
+ 
   const [loading, setLoading] = useState(false)
   useEffect(()=>{
     const timer = setTimeout(() => {
@@ -17,7 +21,7 @@ export default function Home() {
     return ()=> clearTimeout(timer)
 },[])
   return (
-    <main className='flex w-full flex-col mb-3'>
+    <main className='flex w-full flex-col mb-3 overflow-hidden'>
 
 {loading ? (
     <SmoothScroll>
@@ -30,9 +34,7 @@ export default function Home() {
      <section>
       <About/>      
      </section>
-     <main >
-        
-     </main>
+ 
     </div>
     </SmoothScroll>
   ): (
