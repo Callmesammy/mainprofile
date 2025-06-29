@@ -6,6 +6,7 @@ import Play from '@/components/play'
 import Smile from '@/components/smile'
 import About from './_components/aboutme'
 import SmoothScroll from '@/components/smoothScroll';
+import Projecting from './_components/project/projects'
 
 
 
@@ -34,7 +35,10 @@ export default function Home() {
      <section>
       <About/>      
      </section>
- 
+    <section>
+  <Projecting/>
+  gdgd
+      </section>
     </div>
     </SmoothScroll>
   ): (
