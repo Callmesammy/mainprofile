@@ -6,11 +6,11 @@ const MainBody = () => {
 
 
     return (
-        <div className="w-full flex px-2 overflo flex-col justify-between">
+        <div className="w- flex px-2 overflo flex-col justify-between">
             <h1  onMouseOver={() => {setIsActive(true)}} onMouseLeave={() => {setIsActive(false)}} style={{fontFamily: 'Pilowlava', fontSize: "clamp(3rem, 26vw, 400px)"}} className="font-bold cursor-none  flex pilowlava shrink"> SAMO</h1>
             <Cursor isActive={isActive}/>
-            <div className='px-4 lg:w-full flex w-3xl justify-between text-xs font-semibold'>
-                <span>
+            <div className='px-4 w-full flex  text-xs font-semibold'>
+                <span className=" w-sm flex flex-col">
                     <li>Front-end</li>
                     <li>Backend</li>
                     <li>DrzzleOrm</li>
@@ -18,15 +18,15 @@ const MainBody = () => {
                     <li>Postgress</li>
                     <li>TailwindCss</li>
                 </span>
-                <span className='gap-3 space-x-6 grid md:grid-cols-2 '>
-                    <span className=''>
-                         <li>SAY HELLO AT</li>
-                    <li>samsonimoh17@gmail.com</li>
-                    <li>[ ....... ]</li>
+                <span className='gap- space-x-6 grid grid-cols-2 w-full '>
+                    <span className='flex flex-col w-md'>
+                    <li>SAY HELLO AT</li>
+                    <li>samsonimoh17</li>
+                    <li>[@gmail.com .. ]</li>
                     </span>
                     
 
-                    <span>
+                    <span className='flex flex-col w-md'>
                     <li>SAMSON MOSES </li>
                     <li>2025</li>
                     <li>Portfolio of work</li>
