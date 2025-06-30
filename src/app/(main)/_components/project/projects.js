@@ -32,12 +32,12 @@ export default function Projecting() {
   ]
 
   return (
-    <main className={style.main}>
-      <div className={style.gallery}>
+    <main className="flex pt-7  mb-3">
+      <div className="h-[10%] w-full space-y-8 bg-white text-black items-center justify-center">
         <p>Featured Work</p>
           {
             projects.map( project => {
-              return <Project project={project}/>
+              return < Project project={project}/>
             })
           }
       </div>

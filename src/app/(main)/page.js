@@ -30,10 +30,10 @@ export default function Home() {
 
              <MainBody/>
  
-       <section className="hidden ">
+       <section className=" ">
       <About/>      
      </section>
-    <section className="hidden md:block w-full">
+    <section className=" md:block w-full">
   <Projecting/>
       </section>
     </div>
