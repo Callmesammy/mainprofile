@@ -1,10 +1,37 @@
+"use client"
+
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/all";
+import { SplitText } from "gsap/SplitText";
+import { Kaushan_Script } from "next/font/google";
+import { useEffect } from "react";
+
+
+const kaushan = Kaushan_Script({
+  weight: "400",
+  subsets: ['latin'],
+});
+
+gsap.registerPlugin(ScrollTrigger, SplitText)
 const About = () => {
+    useEffect(()=>{
+    const timeln = new SplitText(".txt", {type: "lines"})
+     
+      const tmln = gsap.timeline({
+        scrollTrigger: {
+          trigger: timeln.lines, 
+          start: "top 80%", 
+          toggleActions: "play none none reverse"
+        }
+      })
+      tmln.from(timeln.lines, {yPercent: 100, ease: "expo.out", duration: 1, opacity: 0, stagger: 0.09})
+    },[])
   return (
-    <div className="pb-3 pt-12 flex-col px-10 w-full grid grid-cols-2 md:text-2xl text-sm bg-white text-black gap-2 ">
-      <h1 className="text-3xl font-bold"> About /</h1>
+    <div className={`pb-3 text-lg md:text-xl pt-12 items-center  h-[500px] md:h-[700px] p-2 flex-col px-10 w-full grid grid-cols-2  -z-5 bg-white text-black gap-2 ${kaushan.className}`}>
+      <h1 className="text-3xl txt doc flex font-bold items-center justify-center"> About /</h1>
 
       <p
-        
+        className="txt w-full justify-end "
       >
         a passionate and versatile software engineer with strong skills in
         full-stack development, UI/UX, and modern web technologies. I enjoy
@@ -12,7 +39,7 @@ const About = () => {
         Tailwind CSS, Supabase, and Drizzle ORM. 
       </p>
 
-      <p>I thrive on solving real-world
+      <p className="txt">I thrive on solving real-world
         problems through clean, thoughtful code and seamless user experiences.
         Always learning, always building — with a focus on innovation and
         impact. </p> 

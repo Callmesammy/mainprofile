@@ -37,6 +37,9 @@ export default function Home() {
   <Projecting/>
       </section>
     </div>
+    <section className="w-full h-dvh flex bg-white text-black">
+      rff
+      </section>
     </SmoothScroll>
   ): (
   <div className='flex gap-2 w-full items-center h-screen  justify-center '>
