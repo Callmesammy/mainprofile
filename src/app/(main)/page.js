@@ -7,6 +7,7 @@ import Smile from '@/components/smile'
 import About from './_components/aboutme'
 import SmoothScroll from '@/components/smoothScroll';
 import Projecting from './_components/project/projects'
+import Business from './_components/Business'
 
 
 
@@ -37,12 +38,12 @@ export default function Home() {
   <Projecting/>
       </section>
     </div>
-    <section className="w-full h-dvh flex bg-white text-black">
-      rff
+    <section className="w-full h-dvh flex bg-[#f4f0ea] text-black">
+      <Business/>
       </section>
     </SmoothScroll>
   ): (
-  <div className='flex gap-2 w-full items-center h-screen  justify-center '>
+  <div className='flex gap-2 w-full items-center h-screen  justify-center  '>
     <Play/>
     <Smile/>
   </div>
