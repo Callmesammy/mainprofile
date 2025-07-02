@@ -27,19 +27,19 @@ const About = () => {
       tmln.from(timeln.lines, {yPercent: 100, ease: "expo.out", duration: 1, opacity: 0, stagger: 0.09})
     },[])
   return (
-    <div className={`  lg:rounded-br-[600px] shadow-md text-md md:text-xl pt-12 items-center  h-[500px] md:h-[700px] p-2 flex-col px-10 w-full grid grid-cols-2 pb-3 -z-5 bg-[#f4f0ea] text-black gap-2 ${kaushan.className}`}>
+    <div className={` lg:rounded-tl-[400px] lg:rounded-br-[600px]  shadow-md text-md md:text-xl pt-12 items-center  h-[500px] md:h-[700px] p-2 flex-col px-10 w-full grid grid-cols-2 pb-3 -z-5 bg-[#f4f0ea] text-black gap-2 ${kaushan.className}`}>
       <h1 className="text-3xl txt doc flex font-bold items-center justify-center"> About /</h1>
 
       <p
         className="txt w-full justify-end lg:text-2xl items-end  "
       >
-        a passionate and versatile software engineer with strong skills in
+        A passionate and versatile software engineer with strong skills in
         full-stack development, UI/UX, and modern web technologies. I enjoy
         building smooth, scalable applications using tools like Next.js,
         Tailwind CSS, Supabase, and Drizzle ORM. 
       </p>
 
-      <p className="txt">I thrive on solving real-world
+      <p className="txt md:text-2xl">I thrive on solving real-world
         problems through clean, thoughtful code and seamless user experiences.
         Always learning, always building — with a focus on innovation and
         impact. </p> 

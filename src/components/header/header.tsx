@@ -7,14 +7,20 @@ import { opacity, background } from './anim';
 import Nav from './nav';
 import Image from 'next/image';
 
-export default function index() {
+export default function Header() {
 
     const [isActive, setIsActive] = useState(false);
+
+    const clicking =(url: string)=>{
+        window.location.href = url
+    }
 
     return (
         <div className={`${styles.header} sticky`}>
             <div className={styles.bar}>
-                <Link href="/">SAMO</Link>
+                <Link onClick={()=>clicking("/")} href="/">
+                <Image src="/lago.jpeg" alt="logo" width={90} height={30}/>
+                </Link>
                 <div onClick={() => {setIsActive(!isActive)}} className={styles.el}>
                     <div className={`${styles.burger} ${isActive ? styles.burgerActive : ""}`}></div>
                     <div className={styles.label}>
