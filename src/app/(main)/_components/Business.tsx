@@ -7,6 +7,7 @@ import { ShinyButton } from "@/components/magicui/shiny-button";
 
 gsap.registerPlugin(ScrollTrigger);
 
+export const dynamic = "force-dynamic";
 const Business = () => {
   const reft = useRef<HTMLDivElement | null>(null);
   const left = useRef(null);
@@ -64,7 +65,7 @@ const Business = () => {
           <li>[ @gmail.com... ]</li>
         </span>
 
-        <span className="flex  flex-col w-full ">
+        <span className="flex flex-col w-full ">
           <li>SAMSON MOSES </li>
           <li>2025</li>
           <li>Portfolio of work</li>
