@@ -26,7 +26,8 @@ const Business = () => {
 
     },[])
     return (
-        <div ref={reft} className="w-full  justify-center pt-5 flex h-full items-center overflow-hidden flex-col">
+        <div ref={reft} className="w-full  justify-center pt-5 flex h-full items-center overflow-hidden flex relative flex-col">
+            
             <div className=" w-[100%] flex flex-col overflow-x-visible">
         <h1 ref={right} className="  text-center text-[8vw] whitespace-nowrap flex font-bold">Lets Talk / Lets Talk / Lets Talk / Lets Talk</h1>    
         </div>
@@ -37,6 +38,25 @@ const Business = () => {
 
                 </div>
        
+                <div className='text-xs grid grid-cols-3  text-center w-full bottom-10 absolute'>
+            <span className="flex w-full flex-col  ">
+                    <li>Full-stack</li>
+                    <li>DrzzleOrm</li>
+                    <li>TailwindCss</li>
+                </span>
+
+                    <span className=' flex w-full flex-col '>
+                    <li>SAY HELLO AT</li>
+                    <li>samsonimoh17</li>
+                    <li>[ @gmail.com... ]</li>
+                    </span> 
+
+                <span className="flex  flex-col w-full ">
+                    <li>SAMSON MOSES </li>
+                    <li>2025</li>
+                    <li>Portfolio of work</li>
+                    </span>
+            </div>
         </div>
       );
 }
