@@ -6,6 +6,7 @@ import gsap from "gsap";
 import { ShinyButton } from "@/components/magicui/shiny-button";
 
 gsap.registerPlugin(ScrollTrigger);
+
 const Business = () => {
   const reft = useRef<HTMLDivElement | null>(null);
   const left = useRef(null);
