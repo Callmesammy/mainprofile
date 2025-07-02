@@ -54,7 +54,7 @@ const Business = () => {
         <span className="flex w-full flex-col  ">
           <li>Full-stack</li>
           <li>DrzzleOrm</li>
-          <li>TailwindCss</li>
+          <li>GSap</li>
         </span>
 
         <span className=" flex w-full flex-col ">

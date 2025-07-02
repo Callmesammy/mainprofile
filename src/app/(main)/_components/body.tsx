@@ -17,7 +17,7 @@ const MainBody = () => {
             <span className="flex w-full flex-col -z-5 ">
                     <li>Full-stack</li>
                     <li>DrzzleOrm</li>
-                    <li>TailwindCss</li>
+                    <li>Gsap</li>
                 </span>
 
                     <span className=' flex w-full flex-col -z-5'>
