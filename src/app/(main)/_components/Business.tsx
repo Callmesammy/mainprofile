@@ -11,7 +11,7 @@ const Business = () => {
     const right = useRef(null)
 
 
-    useEffect(()=>{
+    useEffect(()  => {
     const tn = gsap.timeline({
         scrollTrigger: {
             trigger: reft.current,
@@ -22,7 +22,6 @@ const Business = () => {
     })
     tn.fromTo(right.current, {xPercent: 0}, {xPercent: 40}, 0)
     tn.fromTo(left.current, {xPercent: 0 }, {xPercent: -100}, 0)
-    return () => tn.kill(); // clean up if component unmounts
 
     },[])
     return (
