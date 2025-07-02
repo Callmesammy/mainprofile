@@ -38,7 +38,7 @@ export default function Home() {
   <Projecting/>
       </section>
     </div>
-    <section className="w-full h-dvh flex bg-[#f4f0ea] text-black">
+    <section className="w-full h-[500px] lg:h-[700px] flex bg-[#f4f0ea] text-black">
       <Business/>
       </section>
     </SmoothScroll>
