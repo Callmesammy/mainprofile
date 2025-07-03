@@ -17,7 +17,7 @@ export default function Header() {
     return (
         <div className={`${styles.header} sticky`}>
             <div className={styles.bar}>
-                <Link onClick={()=> window.location.reload()}  href="/">
+                <Link onClick={()=> window.location.href="/"}  href="/">
                 <Image src="/lago.jpeg" alt="logo" width={70} height={30}/>
                 </Link>
                 <div onClick={() => {setIsActive(!isActive)}} className={styles.el}>
