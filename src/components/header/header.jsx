@@ -13,9 +13,7 @@ export default function Header() {
     const [isActive, setIsActive] = useState(false);
 
    
-    const click (url)={
-
-    }
+   
     return (
         <div className={`${styles.header} sticky`}>
             <div className={styles.bar}>
