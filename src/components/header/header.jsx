@@ -13,11 +13,13 @@ export default function Header() {
     const [isActive, setIsActive] = useState(false);
 
    
+    const click (url)={
 
+    }
     return (
         <div className={`${styles.header} sticky`}>
             <div className={styles.bar}>
-                <Link  href="/">
+                <Link onClick={()=> window.location.reload()}  href="/">
                 <Image src="/lago.jpeg" alt="logo" width={90} height={30}/>
                 </Link>
                 <div onClick={() => {setIsActive(!isActive)}} className={styles.el}>
