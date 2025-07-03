@@ -18,7 +18,7 @@ export default function Header() {
         <div className={`${styles.header} sticky`}>
             <div className={styles.bar}>
                 <Link onClick={()=> window.location.reload()}  href="/">
-                <Image src="/lago.jpeg" alt="logo" width={90} height={30}/>
+                <Image src="/lago.jpeg" alt="logo" width={70} height={30}/>
                 </Link>
                 <div onClick={() => {setIsActive(!isActive)}} className={styles.el}>
                     <div className={`${styles.burger} ${isActive ? styles.burgerActive : ""}`}></div>
