@@ -27,7 +27,9 @@ const About = () => {
       tmln.from(timeln.lines, {yPercent: 100, ease: "expo.out", duration: 1, opacity: 0, stagger: 0.09})
     },[])
   return (
-    <div className={` lg:rounded-tl-[400px] lg:rounded-br-[600px]  shadow-md text-md md:text-xl pt-12 items-center  h-[500px] md:h-[700px] p-2 flex-col px-10 w-full grid grid-cols-2 pb-3 -z-5 bg-[#f4f0ea] text-black gap-2 ${kaushan.className}`}>
+    <div className={` relative lg:rounded-tl-[400px] lg:rounded-br-[600px]  shadow-md text-md md:text-xl pt-12 items-center  h-[500px] md:h-[700px] p-2 flex-col px-10 w-full grid grid-cols-2 pb-3 -z-5 bg-[#f4f0ea] text-black gap-2 ${kaushan.className}`}>
+          <div className={`  border-4 border-dashed border-[#3E245A] absolute lg:rounded-tl-[400px] w-full lg:rounded-br-[600px]  shadow-md  h-full   -z-5 t `}/>
+
       <h1 className="text-3xl txt doc flex font-bold items-center justify-center"> About /</h1>
 
       <p
