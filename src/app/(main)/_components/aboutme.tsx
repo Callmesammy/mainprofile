@@ -30,10 +30,10 @@ const About = () => {
     <div className={` relative lg:rounded-tl-[400px] lg:rounded-br-[600px]  shadow-md text-md md:text-xl pt-12 items-center  h-[500px] md:h-[700px] p-2 flex-col px-10 w-full grid grid-cols-2 pb-3 -z-5 bg-[#f4f0ea] text-black gap-2 ${kaushan.className}`}>
           <div className={`  border-4 border-dashed border-[#3E245A] absolute lg:rounded-tl-[400px] w-full lg:rounded-br-[600px]  shadow-md  h-full   -z-5 t `}/>
 
-      <h1 className="text-3xl txt doc flex font-bold items-center justify-center"> About /</h1>
+      <h1 className=" txt doc flex font-bold items-center justify-center text-7xl"> About /</h1>
 
       <p
-        className="txt w-full justify-end lg:text-2xl items-end  "
+        className="txt w-full justify-end lg:text-3xl items-end  "
       >
         A passionate and versatile software engineer with strong skills in
         full-stack development, UI/UX, and modern web technologies. I enjoy
@@ -41,7 +41,7 @@ const About = () => {
         Tailwind CSS, Supabase, and Drizzle ORM. 
       </p>
 
-      <p className="txt md:text-2xl">I thrive on solving real-world
+      <p className="txt md:text-3xl">I thrive on solving real-world
         problems through clean, thoughtful code and seamless user experiences.
         Always learning, always building — with a focus on innovation and
         impact. </p> 

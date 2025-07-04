@@ -1,12 +1,9 @@
-""
 import { motion } from 'framer-motion';
 import Link from 'next/link';
 import styles from './style.module.scss';
 import { blur, translate } from '../../anim';
-import { useState } from 'react';
 
 export default function Body({links, selectedLink, setSelectedLink}) {
-const [click, setClick] = useState(true)
     const getChars = (word) => {
         let chars = [];
         word.split("").forEach( (char, i) => {
@@ -29,20 +26,14 @@ const [click, setClick] = useState(true)
         {
             links.map( (link, index) => {
                 const { title, href } = link;
-                return <Link key={`l_${index}`} href={href}>
+                return <Link key={`l_${index}`} href={href} >
                 <motion.p
                     onMouseOver={() => {setSelectedLink({isActive: true, index})}} 
                     onMouseLeave={() => {setSelectedLink({isActive: false, index})}} 
                     variants={blur} 
                     animate={selectedLink.isActive && selectedLink.index != index ? "open" : "closed"}>
-                    {
-                    click && <div>
-                            {getChars(title)} 
-
-                    </div>
-
-                          
-                    } 
+                  
+                     {getChars(title)} 
                 </motion.p>
                 </Link>
             })
