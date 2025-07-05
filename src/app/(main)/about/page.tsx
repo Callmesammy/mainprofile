@@ -1,5 +1,9 @@
 import Image from "next/image";
 import About from "../_components/aboutme";
+import { Separator } from "@/components/ui/separator";
+import { FaLinkedin } from "react-icons/fa6";
+import { FaGithubAlt } from "react-icons/fa6";
+import Business from "../_components/Business";
 
 const certs=[
     {
@@ -51,7 +55,27 @@ const AboutPage = () => {
 ))}
 
         </div>
+        <Separator/>
+        <div className="flex gap-3 ">
+        <a
+    href={"https://www.linkedin.com/in/samson-moses-0a8025145/"}
+    target="_blank"
+    rel="noopener noreferrer" className="rounded-full p-3 flex gap-2 font-bold text-blue-400 items-center ">
+        <FaLinkedin className="size-7"/>
+    Linkedin
+    </a>
+    <a
+    href={"https://github.com/Callmesammy"}
+    target="_blank"
+    rel="noopener noreferrer" className=" font-bold text-white flex gap-2 rounded-full p-3 w-32 items-center ">
+       <FaGithubAlt className="size-7" />
+        Github
+
+    </a>
+        </div>
        </div>
+               <Business/>
+
         </div>
     );
 }
