@@ -23,8 +23,8 @@ export default function Header() {
                 <div onClick={() => {setIsActive(!isActive)}} className={styles.el}>
                     <div className={`${styles.burger} ${isActive ? styles.burgerActive : ""}`}></div>
                     <div className={styles.label}>
-                        <motion.p variants={opacity} animate={!isActive ? "open" : "closed"}>Menu</motion.p>
-                        <motion.p variants={opacity} animate={isActive ? "open" : "closed"}>Close</motion.p>
+                        <motion.p variants={opacity} animate={!isActive ? "open" : "closed"} className='text-black'>Menu</motion.p>
+                        <motion.p variants={opacity} animate={isActive ? "open" : "closed"} className='text-black'>Close</motion.p>
                     </div>
                 </div>
                 <motion.div variants={opacity} animate={!isActive ? "open" : "closed"} className={styles.shopContainer}>
@@ -37,7 +37,7 @@ export default function Header() {
             </div>
             <motion.div variants={background} initial="initial" animate={isActive ? "open" : "closed"} className={styles.background}></motion.div>
             <AnimatePresence mode="wait">
-                {isActive && <Nav onClose={()=>setIsActive(false)} />}
+                {isActive && <Nav onClose={()=> setIs} />}
             </AnimatePresence>
         </div>
     )

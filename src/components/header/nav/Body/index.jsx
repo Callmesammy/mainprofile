@@ -3,7 +3,7 @@ import Link from 'next/link';
 import styles from './style.module.scss';
 import { blur, translate } from '../../anim';
 
-export default function Body({links, selectedLink, setSelectedLink}) {
+export default function Body({links, selectedLink, setSelectedLink, onClose}) {
     const getChars = (word) => {
         let chars = [];
         word.split("").forEach( (char, i) => {
@@ -26,7 +26,7 @@ export default function Body({links, selectedLink, setSelectedLink}) {
         {
             links.map( (link, index) => {
                 const { title, href } = link;
-                return <Link key={`l_${index}`} href={href} >
+                return <Link key={`l_${index}`} href={href} onClick={onClose} >
                 <motion.p
                     onMouseOver={() => {setSelectedLink({isActive: true, index})}} 
                     onMouseLeave={() => {setSelectedLink({isActive: false, index})}} 

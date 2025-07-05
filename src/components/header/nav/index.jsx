@@ -43,7 +43,7 @@ export default function Index({onClose}) {
     <motion.div variants={height} initial="initial" animate="enter" exit="exit" className={styles.nav}>
       <div className={styles.wrapper}>
         <div className={styles.container}>
-          <Body  links={links} selectedLink={selectedLink} setSelectedLink={setSelectedLink} onClick={onClose}/>
+          <Body  links={links} selectedLink={selectedLink} setSelectedLink={setSelectedLink} onClose={onClose}/>
           <Footer />
         </div>
         <Image src={links[selectedLink.index].src} isActive={selectedLink.isActive}/>

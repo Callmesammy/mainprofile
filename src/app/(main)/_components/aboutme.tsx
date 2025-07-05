@@ -5,6 +5,7 @@ import { ScrollTrigger } from "gsap/all";
 import { SplitText } from "gsap/SplitText";
 import { Kaushan_Script } from "next/font/google";
 import { useEffect } from "react";
+import { Menup } from "./myHeader/page";
 
 
 const kaushan = Kaushan_Script({
@@ -45,6 +46,8 @@ const About = () => {
         problems through clean, thoughtful code and seamless user experiences.
         Always learning, always building — with a focus on innovation and
         impact. </p> 
+
+
     </div>
   );
 };
