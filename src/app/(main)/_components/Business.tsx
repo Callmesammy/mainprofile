@@ -42,7 +42,7 @@ const Business = () => {
           ref={right}
           className="  text-center text-[8vw] whitespace-nowrap flex font-bold"
         >
-          Lets Talk / Lets Talk / Lets Talk / Lets Talk
+          Lets Talk / Lets Talk / Lets Talk / Lets Talk / Lets Talk / Lets Talk
         </h1>
       </div>
 
