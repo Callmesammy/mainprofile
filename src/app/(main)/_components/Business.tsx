@@ -28,7 +28,7 @@ const Business = () => {
   return (
     <div
       ref={reft}
-      className=" h-[530px] lg:h-[700px]  bg-[#f4f0ea] text-black w-full  justify-center pt-2 space-y-5   items-center overflow-hidden flex relative flex-col"
+      className=" h-[510px] lg:h-[700px]  bg-[#f4f0ea] text-black w-full  justify-center pt-2 space-y-5   items-center overflow-hidden flex relative flex-col"
     >
       <a href="mailto:samsonimoh17@gmail.com?subject=Hello&body=I wanted to reach out about..."> 
 
