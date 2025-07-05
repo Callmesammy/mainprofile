@@ -24,18 +24,31 @@ const certs=[
 
 const AboutPage = () => {
     return (  
-        <div className="w-full flex flex-col relative -z-5">
+        <div className="w-full flex flex-col relative ">
         <About/>
        
        <div className="pt-6 space-y-4 flex-col w-full h-full flex px-3">
         <h1 className="text-2xl font-semibold"> Certifications</h1>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-2 w-full">
-            {certs.map((dt)=>(
-                <a target="_blank" href={dt.link} key={dt.id} className=" rounded-md border border-dashed h-[300px] hover:scale-105 cursor-pointer relative">
-                    <Image src={dt.image} alt="images" fill className="object-fill "/>
-                    <span className="absolute pt-2 p-2 rounded-full text-sm bg-black text-white"><h1>{dt.name} </h1></span>
-                </a>
-            ))}
+        {certs.map((dt) => (
+  <a
+    key={dt.id}
+    href={dt.link}
+    target="_blank"
+    rel="noopener noreferrer"
+    className="z-10 transition-transform duration-300 overflow-hidden rounded-md border border-dashed h-[300px] hover:scale-105 flex cursor-pointer relative"
+  >
+    <Image
+      src={dt.image}
+      alt="images"
+      fill
+      className="object-cover pointer-events-none"
+    />
+    <div className="absolute top-2 left-2 p-2 rounded-full text-xs bg-black text-white">
+      {dt.name}
+    </div>
+  </a>
+))}
 
         </div>
        </div>

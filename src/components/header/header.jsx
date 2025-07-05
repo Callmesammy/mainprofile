@@ -15,7 +15,7 @@ export default function Header() {
    
    
     return (
-        <div className={`${styles.header} sticky`}>
+        <div className={`${styles.header} sticky z-9999`}>
             <div className={styles.bar}>
                 <Link onClick={()=> window.location.href="/"}  href="/">
                 <Image src="/lago.jpeg" alt="logo" width={70} height={30}/>
@@ -37,7 +37,7 @@ export default function Header() {
             </div>
             <motion.div variants={background} initial="initial" animate={isActive ? "open" : "closed"} className={styles.background}></motion.div>
             <AnimatePresence mode="wait">
-                {isActive && <Nav onClose={()=> setIs} />}
+                {isActive && <Nav onClose={()=> setIsActive(false)} />}
             </AnimatePresence>
         </div>
     )
