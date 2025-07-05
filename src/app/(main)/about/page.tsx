@@ -61,14 +61,14 @@ const AboutPage = () => {
     href={"https://www.linkedin.com/in/samson-moses-0a8025145/"}
     target="_blank"
     rel="noopener noreferrer" className="rounded-full p-3 flex gap-2 font-bold text-blue-400 items-center ">
-        <FaLinkedin className="size-7"/>
+        <FaLinkedin className="size-7 hover:scale-105 transition-transfrom duration 500"/>
     Linkedin
     </a>
     <a
     href={"https://github.com/Callmesammy"}
     target="_blank"
     rel="noopener noreferrer" className=" font-bold text-white flex gap-2 rounded-full p-3 w-32 items-center ">
-       <FaGithubAlt className="size-7" />
+       <FaGithubAlt className="size-7 hover:scale-105 transition-transfrom duration 500" />
         Github
 
     </a>
