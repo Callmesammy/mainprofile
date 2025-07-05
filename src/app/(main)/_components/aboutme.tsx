@@ -5,7 +5,6 @@ import { ScrollTrigger } from "gsap/all";
 import { SplitText } from "gsap/SplitText";
 import { Kaushan_Script } from "next/font/google";
 import { useEffect } from "react";
-import { Menup } from "./myHeader/page";
 
 
 const kaushan = Kaushan_Script({
