@@ -8,20 +8,20 @@ import Business from "../_components/Business";
 const certs=[
     {
         id: 1,
-        name: "Full-Stack cert", 
+        name: "EC-Council", 
         image: "/cert.png", 
         link:  "https://www.coursera.org/account/accomplishments/verify/A553QD97UEQX"
     },
     {
         id: 2,
-        name: "Full-Stack cert", 
-        image: "/cert1.png", 
+        name: "Meta", 
+        image: "/cert2.png", 
         link:  "https://www.coursera.org/account/accomplishments/verify/6VFKK53Q6DVB"
     },
     {
         id: 3,
-        name: "Full-Stack cert", 
-        image: "/cert2.png", 
+        name: "Google Cloud", 
+        image: "/cert1.png", 
         link:  "https://www.coursera.org/account/accomplishments/verify/F83ATS4BEXXZ"
     },
 ]
