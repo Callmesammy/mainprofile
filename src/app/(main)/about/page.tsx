@@ -11,14 +11,14 @@ const certs=[
     {
         id: 2,
         name: "Full-Stack cert", 
-        image: "/cert.png", 
+        image: "/cert1.png", 
         link:  "https://www.coursera.org/account/accomplishments/verify/6VFKK53Q6DVB"
     },
     {
         id: 3,
         name: "Full-Stack cert", 
-        image: "/cert.png", 
-        link:  "coursera.org/account/accomplishments/verify/F83ATS4BEXXZ"
+        image: "/cert2.png", 
+        link:  "https://www.coursera.org/account/accomplishments/verify/F83ATS4BEXXZ"
     },
 ]
 
@@ -27,8 +27,17 @@ const AboutPage = () => {
         <div className="w-full flex flex-col relative -z-5">
         <About/>
        
-       <div className="pt-3 flex px-3">
+       <div className="pt-6 space-y-4 flex-col w-full h-full flex px-3">
         <h1 className="text-2xl font-semibold"> Certifications</h1>
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-2 w-full">
+            {certs.map((dt)=>(
+                <a target="_blank" href={dt.link} key={dt.id} className=" rounded-md border border-dashed h-[300px] hover:scale-105 cursor-pointer relative">
+                    <Image src={dt.image} alt="images" fill className="object-fill "/>
+                    <span className="absolute pt-2 p-2 rounded-full text-sm bg-black text-white"><h1>{dt.name} </h1></span>
+                </a>
+            ))}
+
+        </div>
        </div>
         </div>
     );
