@@ -20,8 +20,8 @@ const certs=[
         image: "/cert.png", 
         link:  "coursera.org/account/accomplishments/verify/F83ATS4BEXXZ"
     },
-
 ]
+
 const AboutPage = () => {
     return (  
         <div className="w-full flex flex-col relative -z-5">
