@@ -14,8 +14,8 @@ const links = [
     src: "home.jpeg"
   },
   {
-    title: "Spline",
-    href: "/splin",
+    title: "Projects",
+    href: "/project",
     src: "shop.png"
   },
   {
