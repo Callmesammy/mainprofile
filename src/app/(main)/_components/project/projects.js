@@ -9,33 +9,38 @@ export default function Projecting() {
    const projects = [
     {
       id: 1,
-      title1: "Jomor",
-      title2: "Design",
-      src: "jomor_design.jpeg"
+      title1: "Roadgum",
+      title2: "website",
+      src: "road.png", 
+      link: "https://roadgum-au35.vercel.app/"
     },
     {
       id: 2,
-      title1: "La",
-      title2: "Grange",
-      src: "la_grange.jpeg"
+      title1: "StudyLMS",
+      title2: "Ai",
+      src: "study.png",
+      link: "https://studylms-5h6q.vercel.app/"
     },
     {
       id: 3,
-      title1: "Deux Huit",
-      title2: "Huit",
-      src: "deux_huit_huit.jpeg"
+      title1: "Bar Tipsy",
+      title2: "GSap",
+      src: "tipsy.png",
+      link: "https://bartipsy.vercel.app/"
     },
     {
       id: 4,
-      title1: "Nothing",
-      title2: "Design Studio",
-      src: "nothing_design_studio.png"
+      title1: "Portfolio",
+      title2: "port",
+      src: "port.png",
+      link: "https://antilazig.netlify.app/"
     },
     {
       id: 5,
-      title1: "Mambo",
-      title2: "Mambo",
-      src: "mambo_mambo.jpeg"
+      title1: "Landing page",
+      title2: "Hover",
+      src: "biz.png", 
+      link: "https://landing127.netlify.app/"
     }
   ]
 
