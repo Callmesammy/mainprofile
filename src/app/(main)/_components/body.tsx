@@ -7,7 +7,7 @@ const MainBody = () => {
 
 
     return (
-        <div className="w-full relative pb-3  flex bg-black overflow-hidden flex-col z-5 h-full">
+        <div className="w-full relative pb-3  flex overflow-hidden flex-col z-5 h-full">
            
           
             <div className="w-full h-3 bg-black hidden md:flex pt-5 absolute bottom px-4"/>
@@ -33,10 +33,10 @@ const MainBody = () => {
                     </span>
             </div>
 
-            <div className="hidden md:block w-full h-[500px]  -bottom-[150px] absolute z-10">
+            <div className="hidden md:block w-full h-full  -bottom-[10px] absolute z-10">
  
  <iframe
-src='https://my.spline.design/robotfollowcursorforlandingpage-PBFHNkeWiwHzCLfVMiGXcHZy/' 
+src='https://my.spline.design/robotfollowcursorforlandingpage-5K7F3c47E3yx5sDu1U8EEMw7/' 
 width="100%"
 height="100%"
 allow="autoplay; fullscreen"
