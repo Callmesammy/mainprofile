@@ -31,7 +31,7 @@ export default function Home() {
 
              <MainBody/>
  
-       <section className="pt-5 flex ">
+       <section className=" flex ">
       <About/>      
      </section>
     <section className=" md:block w-full">

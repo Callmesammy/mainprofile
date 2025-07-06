@@ -14,8 +14,8 @@ const links = [
     src: "home.jpeg"
   },
   {
-    title: "Shop",
-    href: "/shop",
+    title: "Spline",
+    href: "/splin",
     src: "shop.png"
   },
   {
@@ -23,16 +23,7 @@ const links = [
     href: "/about",
     src: "about.jpeg"
   },
-  {
-    title: "Lookbook",
-    href: "/lookbook",
-    src: "lookbook.png"
-  },
-  {
-    title: "Contact",
-    href: "/contact",
-    src: "conta.avif"
-  }
+ 
 ]
 
 export default function Index({onClose}) {
