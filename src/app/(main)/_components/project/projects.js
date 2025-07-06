@@ -46,7 +46,7 @@ export default function Projecting() {
 
   return (
     <main className="flex pt-7   mb-3 flex-col ">
-              <div className="w-full items-center justify-center -z-5 p-2 px-8 bg-white text-black grid gap-2  md:hidden lg:hidden">
+              <div className="w-full items-center justify-center  p-2 px-8 bg-white text-black grid gap-2  md:hidden lg:hidden">
               <p className='bg-[#f4f0ea] text-black px-4'>Featured Work</p>
           {projects.map((docs, keys)=>(
             <Link href={docs.link} key={keys} className='gap-3 md:hidden lg:hidden h-[270px] space-y-3  rounded-md px-3   '>
