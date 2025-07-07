@@ -35,16 +35,16 @@ const About = () => {
       <p
         className="txt w-full justify-end lg:text-3xl items-end  "
       >
-        A passionate and versatile software engineer with strong skills in
+        Hey! I'm Samson, A passionate and versatile software engineer with strong skills in
         full-stack development, UI/UX, and modern web technologies. I enjoy
         building smooth, scalable applications using tools like Next.js,
         Tailwind CSS, Supabase, and Drizzle ORM. 
       </p>
 
-      <p className="txt md:text-3xl">I thrive on solving real-world
-        problems through clean, thoughtful code and seamless user experiences.
-        Always learning, always building — with a focus on innovation and
-        impact. </p> 
+      <p className="txt md:text-3xl">Whether it's crafting intuitive user interfaces or architecting scalable backend systems, 
+    I love bringing ideas to life through code. I'm constantly learning and exploring new tools 
+    to improve my workflow and deliver better digital products.
+   </p> 
 
 
     </div>
