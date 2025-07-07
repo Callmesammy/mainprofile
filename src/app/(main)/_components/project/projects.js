@@ -21,27 +21,28 @@ export default function Projecting() {
       src: "study.png",
       link: "https://studylms-5h6q.vercel.app/"
     },
+   
     {
       id: 3,
-      title1: "Bar Tipsy",
-      title2: "GSap",
-      src: "tipsy.png",
-      link: "https://bartipsy.vercel.app/"
-    },
-    {
-      id: 4,
       title1: "Portfolio",
       title2: "port",
       src: "port.png",
       link: "https://antilazig.netlify.app/"
     },
     {
-      id: 5,
+      id: 4,
       title1: "Landing page",
       title2: "Hover",
       src: "biz.png", 
       link: "https://landing127.netlify.app/"
-    }
+    },
+    {
+      id: 5,
+      title1: "Bar Tipsy",
+      title2: "GSap",
+      src: "tipsy.png",
+      link: "https://bartipsy.vercel.app/"
+    },
   ]
 
   return (
@@ -49,9 +50,9 @@ export default function Projecting() {
               <div className="w-full items-center justify-center  p-2 px-8 bg-white text-black grid gap-2  md:hidden lg:hidden">
               <p className='bg-[#f4f0ea] text-black px-4'>Featured Work</p>
           {projects.map((docs, keys)=>(
-            <Link href={docs.link} key={keys} className='gap-3 md:hidden lg:hidden h-[270px] space-y-3  rounded-md px-3   '>
+            <Link href={docs.link} key={keys} className='gap-3 md:hidden lg:hidden h-[246px] space-y-2  rounded-md px-3   '>
                 {docs.title1}
-                <img src={docs.src} alt="images" fill className='object-fill gap-3   flex rounded-md hover:scale-105 ' />
+                <img src={docs.src} alt="images" fill className='object-fill gap-2   flex rounded-md hover:scale-105 ' />
             </Link>
           ))}
         </div>
