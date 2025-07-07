@@ -13,7 +13,6 @@ style={{ borderRadius: '16px' }}
 </div>
 <div className="z-15 flex h-[400px] w-full absolute">
 <h1 className="lg:text-9xl text-6xl ">Projects </h1>
-<div className="z-15 flex h-[400px] w-full absolute">
 
 </div>
         </div>
