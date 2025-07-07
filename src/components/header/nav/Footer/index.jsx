@@ -20,7 +20,7 @@ export default function Footer() {
                     variants={translate} initial="initial" 
                     animate="enter" 
                     exit="exit">
-                    <span>Typography:</span> Google Fonts
+                    <span>email: samsonimoh17@gmail.com:</span> Google Fonts
                 </motion.li>
             </ul>
             <ul>
@@ -29,7 +29,7 @@ export default function Footer() {
                     variants={translate} initial="initial" 
                     animate="enter" 
                     exit="exit">
-                    <span>Images:</span> Freepik, Envato
+                    <span>Number: +234-80 560 31383</span> Freepik, Envato
                 </motion.li>
             </ul>
             <ul>
