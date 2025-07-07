@@ -1,6 +1,9 @@
+import Business from "../_components/Business";
+import Projecting from "../_components/project/projects";
+
 const Splin = () => {
     return (
-        <div className="flex flex-col w-full z-5 h-full bg-black ">
+        <div className="flex flex-col w-full z-5 h-full ">
                       <div className="block z-10 md:block w-full h-[600px] md:h-[650px] relative  ">
  
  <iframe
@@ -16,7 +19,12 @@ style={{ borderRadius: '16px' }}
 <div className="z-15 flex h-[90px] -bottom-[200px]  md:-bottom-[280px] w-full absolute bg-black"/>
 
 </div>
-
+<div>
+      <Projecting/>
+    
+    </div>
+          <Business/>
+    
         </div>
       );
 }
