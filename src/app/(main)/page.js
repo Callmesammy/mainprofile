@@ -43,7 +43,7 @@ export default function Home() {
       </section>
     </SmoothScroll>
   ): (
-  <div className='flex gap-2 w-full items-center h-screen  justify-center  '>
+  <div className='flex gap-2 w-full items-center h-screen  justify-center  translate-[100px]'>
     <Play/>
     <Smile/>
   </div>

@@ -4,6 +4,7 @@ import { ScrollTrigger } from "gsap/all";
 import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ShinyButton } from "@/components/magicui/shiny-button";
+import Link from "next/link";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -30,12 +31,12 @@ const Business = () => {
       ref={reft}
       className=" h-[510px] lg:h-[700px]  bg-[#f4f0ea] text-black w-full  justify-center pt-2 space-y-5   items-center overflow-hidden flex relative flex-col"
     >
-      <a href="mailto:samsonimoh17@gmail.com?subject=Hello&body=I wanted to reach out about..."> 
+      <Link href="/contact"> 
 
       <ShinyButton className="border border-black font-bold p-4 w-42 md:w-62 rounded-full">
     Contact
       </ShinyButton>
-      </a>
+      </Link>
 
       <div className=" w-[100%] flex flex-col overflow-x-visible">
         <h1

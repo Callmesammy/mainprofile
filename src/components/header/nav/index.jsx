@@ -24,6 +24,11 @@ const links = [
     src: "about.jpeg"
   },
  
+  {
+    title: "Contact",
+    href: "/contact",
+    src: "contact.png"
+  },
 ]
 
 export default function Index({onClose}) {
