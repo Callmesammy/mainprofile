@@ -1,11 +1,12 @@
 import Image from "next/image";
 import { BsFillSendArrowUpFill } from "react-icons/bs";
 import { FaGithubAlt, FaLinkedin } from "react-icons/fa6";
+import Business from "../_components/Business";
 
 const Contact = () => {
     return (
-        <div className="w-full h-full flex ">
-              <div className="block z-10 md:block w-full h-[600px] md:h-[650px] relative  ">
+        <div className="w-full h-full flex flex-col">
+              <div className="block z-10 md:block w-full h-screen md:h-[650px] relative  ">
 <div className="w-full h-full absolute flex items-center justify-center z-10">
     <Image src="/about.jpeg" alt="image" width={200} height={130} className="object-cover animate-pulse rotate-9 absolute rounded-full"/>
     </div>
@@ -21,7 +22,7 @@ style={{ borderRadius: '16px' }}
 </div>
 <div className="z-15 flex h-[400px] w-full absolute">
 <h1 className="lg:text-9xl text-6xl text-black ">Contact </h1>
-<div className="z-15 flex  flex-col h-[100px] -bottom-[200px]  md:-bottom-[280px] w-full absolute bg-[#F4F0EA]">
+<div className="z-15 flex  flex-col h-[100px] md:-bottom-[250px] -bottom-[320px]   w-full absolute bg-[#F4F0EA]">
     <a href="mailto:samsonimoh17@gmail.com" target="_blank" className="text-black justify-center flex w-full pt-2 text-2xl items-center gap-2"> <BsFillSendArrowUpFill />
     samsonimoh17@gmail.com</a>
 <div className="flex gap-3 justify-center w-full ">
@@ -44,6 +45,8 @@ style={{ borderRadius: '16px' }}
     </div>
  
 </div>
+               <Business/>
+
         </div>
       );
 }
