@@ -22,7 +22,7 @@ style={{ borderRadius: '16px' }}
 </div>
 <div className="z-15 flex h-[400px] w-full absolute">
 <h1 className="lg:text-9xl text-6xl text-black ">Contact </h1>
-<div className="z-15 flex  flex-col h-[100px] md:-bottom-[250px] -bottom-[420px]   w-full absolute bg-[#F4F0EA]">
+<div className="z-15 flex  flex-col h-[100px] md:-bottom-[250px] -bottom-[460px]   w-full absolute bg-[#F4F0EA]">
     <a href="mailto:samsonimoh17@gmail.com" target="_blank" className="text-black justify-center flex w-full pt-2 text-2xl items-center gap-2"> <BsFillSendArrowUpFill />
     samsonimoh17@gmail.com</a>
 
